@@ -12,11 +12,12 @@
  */
 (function () {
   const CONFIG = {
-    supabaseUrl: 'https://jyrqzjctkmzdvmraqrcv.supabase.co',
-    supabaseKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp5cnF6amN0a216ZHZtcmFxcmN2Iiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc4NjI4MTU3NCwiZXhwIjoyMTAxODU3NTc0fQ.jpzy38i_JqhKiLZwNFXESJo62kk4vWvwCVPLpFIyLjc',
+    supabaseUrl: 'https://qadtcdbahcuxeopmtumr.supabase.co',
+    supabaseKey: 'sb_publishable_8XBtjJOua1lGpj75u32miw_gJm6rdfE',
     heartbeatIntervalMs: 15000,
     minHumanDwellMs: 4000,
     excludedIps: [
+      '217.164.38.200',
       '94.59.222.46',
       '92.99.182.224',
       '2001:8f8:2d49:ae62::ba15:f701',
@@ -420,7 +421,6 @@
         method: 'POST',
         headers: {
           'apikey': CONFIG.supabaseKey,
-          'Authorization': `Bearer ${CONFIG.supabaseKey}`,
           'Content-Type': 'application/json',
           'Prefer': 'resolution=ignore-duplicates'
         },
@@ -675,7 +675,6 @@
         method: 'POST',
         headers: {
           'apikey': CONFIG.supabaseKey,
-          'Authorization': `Bearer ${CONFIG.supabaseKey}`,
           'Content-Type': 'application/json',
           'Prefer': 'resolution=merge-duplicates'
         },
@@ -701,7 +700,6 @@
         method: 'PATCH',
         headers: {
           'apikey': CONFIG.supabaseKey,
-          'Authorization': `Bearer ${CONFIG.supabaseKey}`,
           'Content-Type': 'application/json'
         },
         body: JSON.stringify(payload),
